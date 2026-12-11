@@ -106,3 +106,8 @@ This project was developed to practice core C programming concepts and build a c
 - GCC
 - File-based data storage
 - Git / GitHub
+
+## About this project
+
+This project was created to practice programming
+and improve my development skills.
