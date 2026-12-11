@@ -4,8 +4,6 @@ A console-based Course Management System developed in C.
 
 The application allows administrators, teachers, and students to interact with the system through different role-based menus. It demonstrates fundamental C programming concepts including structures, file handling, functions, authentication, CRUD operations, and persistent data storage.
 
-## Features
-
 ### Administrator
 - Create and manage users
 - Add teachers and students
